@@ -1,0 +1,9 @@
+[Unit]
+Description=Daily Iriski market data update
+
+[Timer]
+OnCalendar=*-*-* 02:00:00 Europe/Moscow
+Persistent=true
+
+[Install]
+WantedBy=timers.target
