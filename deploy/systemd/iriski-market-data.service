@@ -1,0 +1,11 @@
+[Unit]
+Description=Iriski market data update
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=iriski
+WorkingDirectory=/opt/iriski/backend
+EnvironmentFile=/etc/iriski/backend.env
+ExecStart=/bin/bash /opt/iriski/backend/scripts/update-market-data.sh
